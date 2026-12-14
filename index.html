@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 JavaScript Exercises</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 0 16px; line-height: 1.5; }
+    h1 { color: #183153; }
+    section { border: 1px solid #ddd; border-radius: 8px; padding: 14px; margin: 14px 0; }
+    button { padding: 8px 12px; cursor: pointer; }
+    input { padding: 8px; margin: 4px; max-width: 220px; }
+    .output { background: #f3f6fa; padding: 8px; min-height: 24px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>10 JavaScript Exercises</h1>
+  <p>Practice with arrays, objects, functions, and DOM manipulation.</p>
+
+  <section>
+    <h2>1. Sum of Array Elements</h2>
+    <button onclick="showArraySum()">Calculate Sum</button>
+    <p id="out1" class="output"></p>
+  </section>
+
+  <section>
+    <h2>2. Find the Largest Number</h2>
+    <button onclick="showLargest()">Find Largest</button>
+    <p id="out2" class="output"></p>
+  </section>
+
+  <section>
+    <h2>3. Filter Even Numbers</h2>
+    <button onclick="showEvens()">Show Even Numbers</button>
+    <p id="out3" class="output"></p>
+  </section>
+
+  <section>
+    <h2>4. Reverse an Array</h2>
+    <button onclick="showReverse()">Reverse Array</button>
+    <p id="out4" class="output"></p>
+  </section>
+
+  <section>
+    <h2>5. Student Object</h2>
+    <button onclick="showStudent()">Show Student Details</button>
+    <p id="out5" class="output"></p>
+  </section>
+
+  <section>
+    <h2>6. Update Object Property</h2>
+    <button onclick="updateStudent()">Update Student Marks</button>
+    <p id="out6" class="output"></p>
+  </section>
+
+  <section>
+    <h2>7. Function to Calculate Factorial</h2>
+    <input id="factorialNumber" type="number" min="0" value="5">
+    <button onclick="showFactorial()">Calculate</button>
+    <p id="out7" class="output"></p>
+  </section>
+
+  <section>
+    <h2>8. Function to Check Prime Number</h2>
+    <input id="primeNumber" type="number" value="7">
+    <button onclick="showPrime()">Check</button>
+    <p id="out8" class="output"></p>
+  </section>
+
+  <section>
+    <h2>9. DOM: Change Text</h2>
+    <p id="changeText">This is the original text.</p>
+    <button onclick="changeText()">Change Text</button>
+  </section>
+
+  <section>
+    <h2>10. DOM: Add Items to a List</h2>
+    <input id="itemInput" type="text" placeholder="Enter an item">
+    <button onclick="addItem()">Add Item</button>
+    <ul id="itemList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
